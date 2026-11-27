@@ -1,0 +1,10 @@
+Conseil constitutionnel decisions (dcc/, ep/, el/, cta/ ...): official judicial texts of the Republic of Côte
+d'Ivoire as published by the Council (conseil-constitutionnel.ci); official texts of a legislative, administrative or
+judicial nature are excluded from copyright protection (Bangui Agreement, Annex VII, article 6; Loi n° 2016-555, art. 8).
+
+OHADA decisions (ohada/): from the dataset "OHADA CCJA Court Decisions Corpus", Maathis-com,
+https://huggingface.co/datasets/Maathis-com/ohada-ccja-corpus, licensed CC-BY-4.0
+(https://creativecommons.org/licenses/by/4.0/). Attribution: Maathis-com. Changes: decision text only; summaries,
+headnotes and commentary removed; one file per decision.
+
+Lexifina's own contributions (file layout, commit metadata): CC0 1.0.
