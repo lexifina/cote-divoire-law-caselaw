@@ -1,4 +1,4 @@
-# Côte d'Ivoire : jurisprudence (privé)
+# Côte d'Ivoire : jurisprudence
 
 Décisions de justice ivoiriennes et décisions qui s'y appliquent, une par fichier, rangées par juridiction et par année :
 
